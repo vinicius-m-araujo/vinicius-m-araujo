@@ -129,14 +129,14 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="379" height="75" rx="12" fill="#F3FAF5" stroke="#CBE5D3" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="379" height="75" rx="12" fill="#F8F4FC" stroke="#E0D0F0" stroke-width="1"/>
   
     <g class="flip" style="--d:0.38s">
-      <rect x="18" y="18" width="40" height="40" rx="8" fill="#E1EFE5" stroke="#CBE5D3" stroke-width="1"/>
-      <g transform="translate(26, 26) scale(1.0000)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#1F9D45"/></g>
-      <text x="74" y="44" font-size="16" font-weight="700" fill="#0D2014">Email</text>
-      <rect x="326" y="33" width="10" height="10" rx="2.5" fill="#58C87B"/>
-      <text x="356" y="44" text-anchor="end" font-size="15" font-weight="700" fill="#1F9D45">↗</text>
+      <rect x="18" y="18" width="40" height="40" rx="8" fill="#ECE3F6" stroke="#E0D0F0" stroke-width="1"/>
+      <g transform="translate(26, 26) scale(1.0000)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#7C3AED"/></g>
+      <text x="74" y="44" font-size="16" font-weight="700" fill="#1A0E29">Email</text>
+      <rect x="326" y="33" width="10" height="10" rx="2.5" fill="#A97CED"/>
+      <text x="356" y="44" text-anchor="end" font-size="15" font-weight="700" fill="#7C3AED">↗</text>
     </g>
   
 </svg>

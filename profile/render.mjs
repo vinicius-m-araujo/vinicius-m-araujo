@@ -274,7 +274,7 @@ async function renderHeaderCard(mode, palette, avatarGrid) {
         const delay = (0.35 + c * 0.045 + r * 0.015).toFixed(3);
         const sweepDelay = (1.35 + c * 0.035).toFixed(3);
         const letterFill = palette.squares[4];
-        const sweepFill = mode === "dark" ? "#B8FFD0" : "#58C87B";
+        const sweepFill = palette.sweep || (mode === "dark" ? "#E9D5FF" : "#A78BFA");
         nameRects.push(
           `<rect class="pop" style="--d:${delay}s" x="${x}" y="${y}" width="${sqW}" height="${sqH}" rx="4" fill="${letterFill}"/>`,
           `<rect class="sweep" style="--d:${sweepDelay}s" opacity="0" x="${x}" y="${y}" width="${sqW}" height="${sqH}" rx="4" fill="${sweepFill}"/>`
@@ -466,11 +466,14 @@ async function renderLanguagesCard(mode, palette, ghData) {
     }
   }
 
-  // Distinct green-spectrum tones so every slice stands out clearly in the 10x10 grid
-  const langShades =
-    mode === "dark"
-      ? ["#39D353", "#26A641", "#006D32", "#7CE38B", "#184D2C", "#4A6E57"]
-      : ["#116329", "#239A44", "#58C87B", "#0D3B1D", "#8ADAA1", "#71947C"];
+  const langShades = palette.langShades || [
+    palette.squares[4],
+    palette.squares[3],
+    palette.squares[2],
+    palette.accent,
+    palette.squares[1],
+    palette.secondary,
+  ];
 
   // Allocate exact 100 squares
   const counts = langs.map((l) => Math.round(l.percent));
@@ -604,7 +607,7 @@ async function renderStreakCard(mode, palette, ghData) {
       ) {
         const hiDelay = (1.6 + streakIdx * 0.055).toFixed(3);
         streakIdx += 1;
-        const hiColor = mode === "dark" ? "#88F5A0" : "#0A4A1D";
+        const hiColor = palette.streakHi || (mode === "dark" ? "#DFB8FF" : "#4C1D95");
         cells.push(
           `<rect class="streak-hi" style="--d:${hiDelay}s" x="${x}" y="${y}" width="${sq}" height="${sq}" rx="2.5" fill="${hiColor}" stroke="${palette.card}" stroke-width="1"/>`
         );

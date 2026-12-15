@@ -57,7 +57,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img alt="monetis-backend: Personal finance REST API built with ASP.NET Core, JWT &amp; SQL Server." src="profile/cards/project-1-dark.svg" width="49%" />
+  <img alt="monetis-backend: Personal finance REST API &amp; architecture lab built with ASP.NET Core &amp; SQL Server." src="profile/cards/project-1-dark.svg" width="49%" />
 </picture>
 </a>
 &nbsp;
