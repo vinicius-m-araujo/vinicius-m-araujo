@@ -1,0 +1,134 @@
+{
+  "username": "vinicius-m-araujo",
+  "headerName": "VINI",
+  "role": "Software Engineer · .NET, C# & Software Architecture",
+  "location": "Brazil",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "crop": {
+      "left": 0.14,
+      "top": 0.06,
+      "size": 0.72
+    }
+  },
+  "about": [
+    {
+      "message": "building monetis-backend & monetis-web with Clean Architecture",
+      "date": "today"
+    },
+    {
+      "message": "exploring Go systems & Windows tooling in focus-guard",
+      "date": "this week"
+    },
+    {
+      "message": "shipped PromoBot (.NET 10 + MTProto) for real-time deal alerts",
+      "date": "last month"
+    },
+    {
+      "message": "init: .NET, C# & distributed systems journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "C#", "icon": "csharp" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Angular", "icon": "angular" },
+    { "name": "Go", "icon": "go" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Postman", "icon": "postman" },
+    { "name": "SQL Server", "icon": "sqlserver" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "RabbitMQ", "icon": "rabbitmq" },
+    { "name": "Actions", "icon": "githubactions" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "HTML5", "icon": "html5" }
+  ],
+  "projects": [
+    {
+      "name": "monetis-backend",
+      "url": "https://github.com/vinicius-m-araujo/monetis-backend",
+      "description": "Personal finance REST API built with ASP.NET Core, JWT & SQL Server.",
+      "language": "C#",
+      "tags": ["ASP.NET Core", "SQL Server", "JWT"]
+    },
+    {
+      "name": "monetis-web",
+      "url": "https://github.com/vinicius-m-araujo/monetis-web",
+      "description": "Personal finance web client crafted with Angular 21 and TypeScript.",
+      "language": "TypeScript",
+      "tags": ["Angular", "SCSS", "Frontend"]
+    },
+    {
+      "name": "focus-guard",
+      "url": "https://github.com/vinicius-m-araujo/focus-guard",
+      "description": "System-wide Windows blocker with Pomodoro, tray app & web UI.",
+      "language": "Go",
+      "tags": ["Go", "Windows", "Productivity"]
+    },
+    {
+      "name": "PromoBot",
+      "url": "https://github.com/vinicius-m-araujo/PromoBot",
+      "description": "Real-time Telegram deals monitor using .NET 10, EF Core & MTProto.",
+      "language": "C#",
+      "tags": ["NET 10", "EF Core", "Telegram"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/vinicius-m-araujo"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/vinicius-morais-araujo"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:vinidev.morais@gmail.com"
+    }
+  ],
+  "theme": {
+    "name": "green",
+    "light": {
+      "card": "#F3FAF5",
+      "border": "#CBE5D3",
+      "text": "#0D2014",
+      "secondary": "#4E6E58",
+      "accent": "#1F9D45",
+      "squares": ["#E1EFE5", "#A7E3B8", "#58C87B", "#239A44", "#116329"],
+      "avatarShades": [
+        "#E1EFE5",
+        "#BFECC9",
+        "#8ADAA1",
+        "#52C374",
+        "#279B48",
+        "#177232",
+        "#0C421C"
+      ]
+    },
+    "dark": {
+      "card": "#09130D",
+      "border": "#1B3524",
+      "text": "#EDF9F0",
+      "secondary": "#85A78F",
+      "accent": "#39D353",
+      "squares": ["#14241A", "#0E4429", "#006D32", "#26A641", "#39D353"],
+      "avatarShades": [
+        "#122319",
+        "#143D24",
+        "#176335",
+        "#1F8C46",
+        "#2FB85B",
+        "#4FE073",
+        "#88F5A0"
+      ]
+    }
+  }
+}

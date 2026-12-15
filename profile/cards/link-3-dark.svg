@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="76" viewBox="0 0 380 76" role="img">
+  <style>
+    
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-weight: 400;
+        src: url("data:font/woff2;base64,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") format("woff2");
+      }
+    
+
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-weight: 700;
+        src: url("data:font/woff2;base64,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") format("woff2");
+      }
+    
+    
+  svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .pop {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: sp-pop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    animation-delay: var(--d, 0s);
+  }
+  .fade {
+    animation: sp-fade 12s ease-out infinite both;
+    animation-delay: var(--d, 0s);
+  }
+  .flip {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: sp-flip 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    animation-delay: var(--d, 0s);
+  }
+  .drop {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: sp-drop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    animation-delay: var(--d, 0s);
+  }
+  .sweep {
+    animation: sp-sweep 12s ease-in-out infinite both;
+    animation-delay: var(--d, 0s);
+  }
+  .streak-hi {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: sp-streak 12s ease-out infinite both;
+    animation-delay: var(--d, 0s);
+  }
+  .branch-line {
+    animation: sp-line 12s ease-out infinite both;
+  }
+  .noise-sq {
+    animation: sp-noise 12s ease-out infinite both;
+    animation-delay: var(--d, 0s);
+  }
+  .after-bar {
+    animation: sp-after-bar 12s ease-out infinite both;
+  }
+
+  @keyframes sp-pop {
+    0% { opacity: 0; transform: scale(0.25); }
+    4% { opacity: 1; transform: scale(1.06); }
+    6%, 84% { opacity: 1; transform: scale(1); }
+    90%, 100% { opacity: 0; transform: scale(0.25); }
+  }
+  @keyframes sp-fade {
+    0% { opacity: 0; transform: translateY(4px); }
+    5%, 84% { opacity: 1; transform: translateY(0); }
+    90%, 100% { opacity: 0; transform: translateY(4px); }
+  }
+  @keyframes sp-flip {
+    0% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    5%, 84% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    90%, 100% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+  }
+  @keyframes sp-drop {
+    0% { opacity: 0; transform: translateY(-20px) scale(0.85); }
+    5%, 84% { opacity: 1; transform: translateY(0) scale(1); }
+    90%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+  }
+  @keyframes sp-sweep {
+    0%, 18% { opacity: 0; }
+    24% { opacity: 0.65; }
+    32%, 100% { opacity: 0; }
+  }
+  @keyframes sp-streak {
+    0%, 16% { opacity: 0; transform: scale(0.5); }
+    21%, 84% { opacity: 1; transform: scale(1); }
+    90%, 100% { opacity: 0; transform: scale(0.5); }
+  }
+  @keyframes sp-line {
+    0% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    16%, 84% { stroke-dashoffset: 0; opacity: 1; }
+    91%, 100% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+  }
+  @keyframes sp-noise {
+    0% { opacity: 0.85; }
+    9%, 86% { opacity: 0; }
+    93%, 100% { opacity: 0.85; }
+  }
+  @keyframes sp-after-bar {
+    0%, 18% { opacity: 0; transform: translateX(-6px); }
+    23%, 84% { opacity: 1; transform: translateX(0); }
+    90%, 100% { opacity: 0; transform: translateX(-6px); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pop, .fade, .flip, .drop, .branch-line, .after-bar {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+      stroke-dashoffset: 0 !important;
+    }
+    .sweep, .noise-sq {
+      animation: none !important;
+      opacity: 0 !important;
+    }
+    .streak-hi {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+  }
+
+    
+  </style>
+  <rect x="0.5" y="0.5" width="379" height="75" rx="12" fill="#09130D" stroke="#1B3524" stroke-width="1"/>
+  
+    <g class="flip" style="--d:0.38s">
+      <rect x="18" y="18" width="40" height="40" rx="8" fill="#14241A" stroke="#1B3524" stroke-width="1"/>
+      <g transform="translate(26, 26) scale(1.0000)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#39D353"/></g>
+      <text x="74" y="44" font-size="16" font-weight="700" fill="#EDF9F0">Email</text>
+      <rect x="326" y="33" width="10" height="10" rx="2.5" fill="#006D32"/>
+      <text x="356" y="44" text-anchor="end" font-size="15" font-weight="700" fill="#39D353">↗</text>
+    </g>
+  
+</svg>
