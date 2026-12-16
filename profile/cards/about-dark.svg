@@ -22,91 +22,91 @@
   .pop {
     transform-box: fill-box;
     transform-origin: center;
-    animation: sp-pop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    animation: sp-pop 10s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     animation-delay: var(--d, 0s);
   }
   .fade {
-    animation: sp-fade 12s ease-out infinite both;
+    animation: sp-fade 10s ease-out infinite both;
     animation-delay: var(--d, 0s);
   }
   .flip {
     transform-box: fill-box;
     transform-origin: center;
-    animation: sp-flip 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    animation: sp-flip 10s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     animation-delay: var(--d, 0s);
   }
   .drop {
     transform-box: fill-box;
     transform-origin: center;
-    animation: sp-drop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    animation: sp-drop 10s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     animation-delay: var(--d, 0s);
   }
   .sweep {
-    animation: sp-sweep 12s ease-in-out infinite both;
+    animation: sp-sweep 10s ease-in-out infinite both;
     animation-delay: var(--d, 0s);
   }
   .streak-hi {
     transform-box: fill-box;
     transform-origin: center;
-    animation: sp-streak 12s ease-out infinite both;
+    animation: sp-streak 10s ease-out infinite both;
     animation-delay: var(--d, 0s);
   }
   .branch-line {
-    animation: sp-line 12s ease-out infinite both;
+    animation: sp-line 10s ease-out infinite both;
   }
   .noise-sq {
-    animation: sp-noise 12s ease-out infinite both;
+    animation: sp-noise 10s ease-out infinite both;
     animation-delay: var(--d, 0s);
   }
   .after-bar {
-    animation: sp-after-bar 12s ease-out infinite both;
+    animation: sp-after-bar 10s ease-out infinite both;
   }
 
   @keyframes sp-pop {
-    0%, 66% { opacity: 1; transform: scale(1); }
-    72%, 75% { opacity: 0; transform: scale(0.25); }
-    80% { opacity: 1; transform: scale(1.06); }
-    83%, 100% { opacity: 1; transform: scale(1); }
+    0% { opacity: 0; transform: scale(0.25); }
+    6% { opacity: 1; transform: scale(1.08); }
+    10%, 76% { opacity: 1; transform: scale(1); }
+    84%, 100% { opacity: 0; transform: scale(0.25); }
   }
   @keyframes sp-fade {
-    0%, 66% { opacity: 1; transform: translateY(0); }
-    72%, 75% { opacity: 0; transform: translateY(4px); }
-    82%, 100% { opacity: 1; transform: translateY(0); }
+    0% { opacity: 0; transform: translateY(4px); }
+    7%, 76% { opacity: 1; transform: translateY(0); }
+    84%, 100% { opacity: 0; transform: translateY(4px); }
   }
   @keyframes sp-flip {
-    0%, 66% { opacity: 1; transform: scaleX(1) scaleY(1); }
-    72%, 75% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
-    82%, 100% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    0% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    7%, 76% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    84%, 100% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
   }
   @keyframes sp-drop {
-    0%, 66% { opacity: 1; transform: translateY(0) scale(1); }
-    72%, 75% { opacity: 0; transform: translateY(-18px) scale(0.85); }
-    82%, 100% { opacity: 1; transform: translateY(0) scale(1); }
+    0% { opacity: 0; transform: translateY(-20px) scale(0.85); }
+    7%, 76% { opacity: 1; transform: translateY(0) scale(1); }
+    84%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
   }
   @keyframes sp-sweep {
-    0%, 82% { opacity: 0; }
-    86% { opacity: 0.65; }
-    91%, 100% { opacity: 0; }
+    0%, 20% { opacity: 0; }
+    28% { opacity: 0.72; }
+    38%, 100% { opacity: 0; }
   }
   @keyframes sp-streak {
-    0%, 66% { opacity: 1; transform: scale(1); }
-    72%, 77% { opacity: 0; transform: scale(0.5); }
-    84%, 100% { opacity: 1; transform: scale(1); }
+    0%, 10% { opacity: 0; transform: scale(0.5); }
+    16%, 76% { opacity: 1; transform: scale(1); }
+    84%, 100% { opacity: 0; transform: scale(0.5); }
   }
   @keyframes sp-line {
-    0%, 66% { stroke-dashoffset: 0; opacity: 1; }
-    72%, 75% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
-    86%, 100% { stroke-dashoffset: 0; opacity: 1; }
+    0% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    16%, 76% { stroke-dashoffset: 0; opacity: 1; }
+    85%, 100% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
   }
   @keyframes sp-noise {
-    0%, 73% { opacity: 0; }
-    76% { opacity: 0.85; }
-    82%, 100% { opacity: 0; }
+    0% { opacity: 0.88; }
+    9%, 80% { opacity: 0; }
+    88%, 100% { opacity: 0.88; }
   }
   @keyframes sp-after-bar {
-    0%, 66% { opacity: 1; transform: translateX(0); }
-    72%, 82% { opacity: 0; transform: translateX(-6px); }
-    87%, 100% { opacity: 1; transform: translateX(0); }
+    0%, 14% { opacity: 0; transform: translateX(-6px); }
+    20%, 76% { opacity: 1; transform: translateX(0); }
+    84%, 100% { opacity: 0; transform: translateX(-6px); }
   }
 
   @media (prefers-reduced-motion: reduce) {

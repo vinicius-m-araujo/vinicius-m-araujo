@@ -289,9 +289,9 @@ async function renderHeaderCard(mode, palette, avatarGrid) {
   const body = `
     <g>${squares.join("")}</g>
     <g>${nameRects.join("")}</g>
-    <text class="fade" style="--d:1.2s" x="430" y="344" font-size="18" font-weight="700" fill="${palette.text}">${escapeXml(roleText)}</text>
-    <rect class="pop" style="--d:1.35s" x="430" y="366" width="10" height="10" rx="2.5" fill="${palette.accent}"/>
-    <text class="fade" style="--d:1.4s" x="448" y="375.5" font-size="14" font-weight="400" fill="${palette.secondary}">${escapeXml(locText)}</text>
+    <text x="430" y="344" font-size="18" font-weight="700" fill="${palette.text}">${escapeXml(roleText)}</text>
+    <rect class="pop" style="--d:0.9s" x="430" y="366" width="10" height="10" rx="2.5" fill="${palette.accent}"/>
+    <text x="448" y="375.5" font-size="14" font-weight="400" fill="${palette.secondary}">${escapeXml(locText)}</text>
   `;
 
   return wrapSvg({
@@ -740,11 +740,11 @@ async function renderProjectCard(project, index, mode, palette) {
 
   const body = `
     ${accentSquares.join("")}
-    <text class="fade" style="--d:${delayBase}s" x="28" y="64" font-size="20" font-weight="700" fill="${palette.text}">${escapeXml(project.name)}</text>
-    <text class="fade" style="--d:${delayBase}s" x="${width - 28}" y="58" text-anchor="end" font-size="16" font-weight="700" fill="${palette.accent}">↗</text>
+    <text x="28" y="64" font-size="20" font-weight="700" fill="${palette.text}">${escapeXml(project.name)}</text>
+    <text class="pop" style="--d:${delayBase}s" x="${width - 28}" y="58" text-anchor="end" font-size="16" font-weight="700" fill="${palette.accent}">↗</text>
     ${descSvg}
-    <g class="fade" style="--d:${(Number(delayBase) + 0.2).toFixed(2)}s">
-      <rect x="28" y="152" width="11" height="11" rx="3" fill="${palette.accent}"/>
+    <g>
+      <rect class="pop" style="--d:${(Number(delayBase) + 0.15).toFixed(2)}s" x="28" y="152" width="11" height="11" rx="3" fill="${palette.accent}"/>
       <text x="46" y="162" font-size="12.5" font-weight="700" fill="${palette.text}">${escapeXml(project.language)}</text>
     </g>
     ${tagSvg.join("")}
@@ -762,10 +762,10 @@ async function renderLinkCard(link, index, mode, palette) {
     <g class="flip" style="--d:${delay}s">
       <rect x="18" y="18" width="40" height="40" rx="8" fill="${palette.squares[0]}" stroke="${palette.border}" stroke-width="1"/>
       ${renderIcon(link.icon, palette.accent, 26, 26, 24)}
-      <text x="74" y="44" font-size="16" font-weight="700" fill="${palette.text}">${escapeXml(link.label)}</text>
       <rect x="${width - 54}" y="33" width="10" height="10" rx="2.5" fill="${palette.squares[2]}"/>
-      <text x="${width - 24}" y="44" text-anchor="end" font-size="15" font-weight="700" fill="${palette.accent}">↗</text>
     </g>
+    <text x="74" y="44" font-size="16" font-weight="700" fill="${palette.text}">${escapeXml(link.label)}</text>
+    <text x="${width - 24}" y="44" text-anchor="end" font-size="15" font-weight="700" fill="${palette.accent}">↗</text>
   `;
 
   return wrapSvg({

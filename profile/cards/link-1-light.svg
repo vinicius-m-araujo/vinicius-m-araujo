@@ -22,91 +22,91 @@
   .pop {
     transform-box: fill-box;
     transform-origin: center;
-    animation: sp-pop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    animation: sp-pop 10s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     animation-delay: var(--d, 0s);
   }
   .fade {
-    animation: sp-fade 12s ease-out infinite both;
+    animation: sp-fade 10s ease-out infinite both;
     animation-delay: var(--d, 0s);
   }
   .flip {
     transform-box: fill-box;
     transform-origin: center;
-    animation: sp-flip 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    animation: sp-flip 10s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     animation-delay: var(--d, 0s);
   }
   .drop {
     transform-box: fill-box;
     transform-origin: center;
-    animation: sp-drop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    animation: sp-drop 10s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
     animation-delay: var(--d, 0s);
   }
   .sweep {
-    animation: sp-sweep 12s ease-in-out infinite both;
+    animation: sp-sweep 10s ease-in-out infinite both;
     animation-delay: var(--d, 0s);
   }
   .streak-hi {
     transform-box: fill-box;
     transform-origin: center;
-    animation: sp-streak 12s ease-out infinite both;
+    animation: sp-streak 10s ease-out infinite both;
     animation-delay: var(--d, 0s);
   }
   .branch-line {
-    animation: sp-line 12s ease-out infinite both;
+    animation: sp-line 10s ease-out infinite both;
   }
   .noise-sq {
-    animation: sp-noise 12s ease-out infinite both;
+    animation: sp-noise 10s ease-out infinite both;
     animation-delay: var(--d, 0s);
   }
   .after-bar {
-    animation: sp-after-bar 12s ease-out infinite both;
+    animation: sp-after-bar 10s ease-out infinite both;
   }
 
   @keyframes sp-pop {
-    0%, 66% { opacity: 1; transform: scale(1); }
-    72%, 75% { opacity: 0; transform: scale(0.25); }
-    80% { opacity: 1; transform: scale(1.06); }
-    83%, 100% { opacity: 1; transform: scale(1); }
+    0% { opacity: 0; transform: scale(0.25); }
+    6% { opacity: 1; transform: scale(1.08); }
+    10%, 76% { opacity: 1; transform: scale(1); }
+    84%, 100% { opacity: 0; transform: scale(0.25); }
   }
   @keyframes sp-fade {
-    0%, 66% { opacity: 1; transform: translateY(0); }
-    72%, 75% { opacity: 0; transform: translateY(4px); }
-    82%, 100% { opacity: 1; transform: translateY(0); }
+    0% { opacity: 0; transform: translateY(4px); }
+    7%, 76% { opacity: 1; transform: translateY(0); }
+    84%, 100% { opacity: 0; transform: translateY(4px); }
   }
   @keyframes sp-flip {
-    0%, 66% { opacity: 1; transform: scaleX(1) scaleY(1); }
-    72%, 75% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
-    82%, 100% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    0% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    7%, 76% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    84%, 100% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
   }
   @keyframes sp-drop {
-    0%, 66% { opacity: 1; transform: translateY(0) scale(1); }
-    72%, 75% { opacity: 0; transform: translateY(-18px) scale(0.85); }
-    82%, 100% { opacity: 1; transform: translateY(0) scale(1); }
+    0% { opacity: 0; transform: translateY(-20px) scale(0.85); }
+    7%, 76% { opacity: 1; transform: translateY(0) scale(1); }
+    84%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
   }
   @keyframes sp-sweep {
-    0%, 82% { opacity: 0; }
-    86% { opacity: 0.65; }
-    91%, 100% { opacity: 0; }
+    0%, 20% { opacity: 0; }
+    28% { opacity: 0.72; }
+    38%, 100% { opacity: 0; }
   }
   @keyframes sp-streak {
-    0%, 66% { opacity: 1; transform: scale(1); }
-    72%, 77% { opacity: 0; transform: scale(0.5); }
-    84%, 100% { opacity: 1; transform: scale(1); }
+    0%, 10% { opacity: 0; transform: scale(0.5); }
+    16%, 76% { opacity: 1; transform: scale(1); }
+    84%, 100% { opacity: 0; transform: scale(0.5); }
   }
   @keyframes sp-line {
-    0%, 66% { stroke-dashoffset: 0; opacity: 1; }
-    72%, 75% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
-    86%, 100% { stroke-dashoffset: 0; opacity: 1; }
+    0% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    16%, 76% { stroke-dashoffset: 0; opacity: 1; }
+    85%, 100% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
   }
   @keyframes sp-noise {
-    0%, 73% { opacity: 0; }
-    76% { opacity: 0.85; }
-    82%, 100% { opacity: 0; }
+    0% { opacity: 0.88; }
+    9%, 80% { opacity: 0; }
+    88%, 100% { opacity: 0.88; }
   }
   @keyframes sp-after-bar {
-    0%, 66% { opacity: 1; transform: translateX(0); }
-    72%, 82% { opacity: 0; transform: translateX(-6px); }
-    87%, 100% { opacity: 1; transform: translateX(0); }
+    0%, 14% { opacity: 0; transform: translateX(-6px); }
+    20%, 76% { opacity: 1; transform: translateX(0); }
+    84%, 100% { opacity: 0; transform: translateX(-6px); }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -134,9 +134,9 @@
     <g class="flip" style="--d:0.10s">
       <rect x="18" y="18" width="40" height="40" rx="8" fill="#F1DFEA" stroke="#E9C9DB" stroke-width="1"/>
       <g transform="translate(26, 26) scale(1.0000)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#C3137A"/></g>
-      <text x="74" y="44" font-size="16" font-weight="700" fill="#290F1E">GitHub</text>
       <rect x="326" y="33" width="10" height="10" rx="2.5" fill="#EA3EA2"/>
-      <text x="356" y="44" text-anchor="end" font-size="15" font-weight="700" fill="#C3137A">↗</text>
     </g>
+    <text x="74" y="44" font-size="16" font-weight="700" fill="#290F1E">GitHub</text>
+    <text x="356" y="44" text-anchor="end" font-size="15" font-weight="700" fill="#C3137A">↗</text>
   
 </svg>
