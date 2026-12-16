@@ -142,7 +142,7 @@
         <rect x="864" y="68" width="384" height="56" rx="8" fill="#291420" fill-opacity="0.5" stroke="#3C1B2E" stroke-width="1"/>
         <text x="880" y="91" font-size="12" font-weight="400" fill="#B992A9">Total Contributions</text>
         <text x="880" y="111" font-size="12" font-weight="400" fill="#B992A9">Past 12 months</text>
-        <text x="1232" y="104" text-anchor="end" font-size="20" font-weight="700" fill="#F434A4">695</text>
+        <text x="1232" y="104" text-anchor="end" font-size="20" font-weight="700" fill="#F434A4">697</text>
       </g>
     
       <g class="fade" style="--d:0.58s">
