@@ -30,22 +30,70 @@
     }
   ],
   "stack": [
-    { "name": "C#", "icon": "csharp" },
-    { "name": ".NET", "icon": "dotnet" },
-    { "name": "TypeScript", "icon": "typescript" },
-    { "name": "Angular", "icon": "angular" },
-    { "name": "Go", "icon": "go" },
-    { "name": "Git", "icon": "git" },
-    { "name": "Docker", "icon": "docker" },
-    { "name": "Postman", "icon": "postman" },
-    { "name": "SQL Server", "icon": "sqlserver" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "SQLite", "icon": "sqlite" },
-    { "name": "Redis", "icon": "redis" },
-    { "name": "RabbitMQ", "icon": "rabbitmq" },
-    { "name": "Actions", "icon": "githubactions" },
-    { "name": "Linux", "icon": "linux" },
-    { "name": "HTML5", "icon": "html5" }
+    {
+      "name": "C#",
+      "icon": "csharp"
+    },
+    {
+      "name": ".NET",
+      "icon": "dotnet"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Angular",
+      "icon": "angular"
+    },
+    {
+      "name": "Go",
+      "icon": "go"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Postman",
+      "icon": "postman"
+    },
+    {
+      "name": "SQL Server",
+      "icon": "sqlserver"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "SQLite",
+      "icon": "sqlite"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "RabbitMQ",
+      "icon": "rabbitmq"
+    },
+    {
+      "name": "Actions",
+      "icon": "githubactions"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    }
   ],
   "projects": [
     {
@@ -53,28 +101,44 @@
       "url": "https://github.com/vinicius-m-araujo/monetis-backend",
       "description": "Personal finance REST API & architecture lab built with ASP.NET Core & SQL Server.",
       "language": "C#",
-      "tags": ["Architecture Lab", "ASP.NET Core", "SQL Server"]
+      "tags": [
+        "Architecture Lab",
+        "ASP.NET Core",
+        "SQL Server"
+      ]
     },
     {
       "name": "monetis-web",
       "url": "https://github.com/vinicius-m-araujo/monetis-web",
       "description": "Personal finance web client crafted with Angular 21 and TypeScript.",
       "language": "TypeScript",
-      "tags": ["Angular", "SCSS", "Frontend"]
+      "tags": [
+        "Angular",
+        "SCSS",
+        "Frontend"
+      ]
     },
     {
       "name": "focus-guard",
       "url": "https://github.com/vinicius-m-araujo/focus-guard",
       "description": "System-wide Windows blocker with Pomodoro, tray app & web UI.",
       "language": "Go",
-      "tags": ["Go", "Windows", "Productivity"]
+      "tags": [
+        "Go",
+        "Windows",
+        "Productivity"
+      ]
     },
     {
       "name": "PromoBot",
       "url": "https://github.com/vinicius-m-araujo/PromoBot",
       "description": "Real-time Telegram deals monitor using .NET 10, EF Core & MTProto.",
       "language": "C#",
-      "tags": ["NET 10", "EF Core", "Telegram"]
+      "tags": [
+        "NET 10",
+        "EF Core",
+        "Telegram"
+      ]
     }
   ],
   "links": [
@@ -95,59 +159,71 @@
     }
   ],
   "theme": {
-    "name": "purple",
+    "name": "random-hsl-325",
     "light": {
-      "card": "#F8F4FC",
-      "border": "#E0D0F0",
-      "text": "#1A0E29",
-      "secondary": "#66517A",
-      "accent": "#7C3AED",
-      "sweep": "#A78BFA",
-      "streakHi": "#4C1D95",
-      "squares": ["#ECE3F6", "#D2B8F2", "#A97CED", "#7C3AED", "#4C1D95"],
+      "card": "#FBF4F8",
+      "border": "#E9C9DB",
+      "text": "#290F1E",
+      "secondary": "#7C506A",
+      "accent": "#C3137A",
+      "sweep": "#F457B3",
+      "streakHi": "#710946",
+      "squares": [
+        "#F1DFEA",
+        "#EE96C9",
+        "#EA3EA2",
+        "#CA127D",
+        "#860952"
+      ],
       "avatarShades": [
-        "#ECE3F6",
-        "#D8C2F4",
-        "#BC94EE",
-        "#9965E5",
-        "#7C3AED",
-        "#5B21B6",
-        "#381174"
+        "#F1DFEA",
+        "#EEAFD4",
+        "#EB70B8",
+        "#E8309C",
+        "#CA127D",
+        "#980B5D",
+        "#65063D"
       ],
       "langShades": [
-        "#4C1D95",
-        "#7C3AED",
-        "#A97CED",
-        "#311068",
-        "#C4A7F5",
-        "#7B6891"
+        "#860952",
+        "#CA127D",
+        "#E949A6",
+        "#9E102E",
+        "#EB8EC4",
+        "#A06A89"
       ]
     },
     "dark": {
-      "card": "#0E0916",
-      "border": "#291C3D",
-      "text": "#F5EEFC",
-      "secondary": "#9E8CB5",
-      "accent": "#A855F7",
-      "sweep": "#E9D5FF",
-      "streakHi": "#DFB8FF",
-      "squares": ["#1B1229", "#3B1D63", "#642BA8", "#8B42E5", "#B56EFF"],
+      "card": "#150A10",
+      "border": "#3C1B2E",
+      "text": "#F8EDF3",
+      "secondary": "#B992A9",
+      "accent": "#F434A4",
+      "sweep": "#FDB4DF",
+      "streakHi": "#FC9CD4",
+      "squares": [
+        "#291420",
+        "#5A163E",
+        "#981662",
+        "#E4118C",
+        "#F745AD"
+      ],
       "avatarShades": [
-        "#170F24",
-        "#2B174A",
-        "#48227D",
-        "#6C32B8",
-        "#8E4AE2",
-        "#B277F7",
-        "#DFB8FF"
+        "#26121E",
+        "#4B1635",
+        "#78174F",
+        "#B11670",
+        "#EE1794",
+        "#F84FB1",
+        "#FD9BD4"
       ],
       "langShades": [
-        "#B56EFF",
-        "#8B42E5",
-        "#642BA8",
-        "#DFB8FF",
-        "#462078",
-        "#6C5B82"
+        "#F745AD",
+        "#E2128C",
+        "#971761",
+        "#FC9CD4",
+        "#711428",
+        "#93627E"
       ]
     }
   }

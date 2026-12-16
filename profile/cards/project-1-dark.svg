@@ -63,50 +63,50 @@
   }
 
   @keyframes sp-pop {
-    0% { opacity: 0; transform: scale(0.25); }
-    4% { opacity: 1; transform: scale(1.06); }
-    6%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.25); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 75% { opacity: 0; transform: scale(0.25); }
+    80% { opacity: 1; transform: scale(1.06); }
+    83%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-fade {
-    0% { opacity: 0; transform: translateY(4px); }
-    5%, 84% { opacity: 1; transform: translateY(0); }
-    90%, 100% { opacity: 0; transform: translateY(4px); }
+    0%, 66% { opacity: 1; transform: translateY(0); }
+    72%, 75% { opacity: 0; transform: translateY(4px); }
+    82%, 100% { opacity: 1; transform: translateY(0); }
   }
   @keyframes sp-flip {
-    0% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
-    5%, 84% { opacity: 1; transform: scaleX(1) scaleY(1); }
-    90%, 100% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    0%, 66% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    72%, 75% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    82%, 100% { opacity: 1; transform: scaleX(1) scaleY(1); }
   }
   @keyframes sp-drop {
-    0% { opacity: 0; transform: translateY(-20px) scale(0.85); }
-    5%, 84% { opacity: 1; transform: translateY(0) scale(1); }
-    90%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+    0%, 66% { opacity: 1; transform: translateY(0) scale(1); }
+    72%, 75% { opacity: 0; transform: translateY(-18px) scale(0.85); }
+    82%, 100% { opacity: 1; transform: translateY(0) scale(1); }
   }
   @keyframes sp-sweep {
-    0%, 18% { opacity: 0; }
-    24% { opacity: 0.65; }
-    32%, 100% { opacity: 0; }
+    0%, 82% { opacity: 0; }
+    86% { opacity: 0.65; }
+    91%, 100% { opacity: 0; }
   }
   @keyframes sp-streak {
-    0%, 16% { opacity: 0; transform: scale(0.5); }
-    21%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.5); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 77% { opacity: 0; transform: scale(0.5); }
+    84%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-line {
-    0% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
-    16%, 84% { stroke-dashoffset: 0; opacity: 1; }
-    91%, 100% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    0%, 66% { stroke-dashoffset: 0; opacity: 1; }
+    72%, 75% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    86%, 100% { stroke-dashoffset: 0; opacity: 1; }
   }
   @keyframes sp-noise {
-    0% { opacity: 0.85; }
-    9%, 86% { opacity: 0; }
-    93%, 100% { opacity: 0.85; }
+    0%, 73% { opacity: 0; }
+    76% { opacity: 0.85; }
+    82%, 100% { opacity: 0; }
   }
   @keyframes sp-after-bar {
-    0%, 18% { opacity: 0; transform: translateX(-6px); }
-    23%, 84% { opacity: 1; transform: translateX(0); }
-    90%, 100% { opacity: 0; transform: translateX(-6px); }
+    0%, 66% { opacity: 1; transform: translateX(0); }
+    72%, 82% { opacity: 0; transform: translateX(-6px); }
+    87%, 100% { opacity: 1; transform: translateX(0); }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -129,31 +129,31 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="629" height="194" rx="12" fill="#0E0916" stroke="#291C3D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="629" height="194" rx="12" fill="#150A10" stroke="#3C1B2E" stroke-width="1"/>
   
-    <rect class="pop" style="--d:0.12s" x="28" y="26" width="9" height="9" rx="2" fill="#3B1D63"/><rect class="pop" style="--d:0.18s" x="42" y="26" width="9" height="9" rx="2" fill="#642BA8"/><rect class="pop" style="--d:0.24s" x="56" y="26" width="9" height="9" rx="2" fill="#8B42E5"/><rect class="pop" style="--d:0.30s" x="70" y="26" width="9" height="9" rx="2" fill="#B56EFF"/>
-    <text class="fade" style="--d:0.10s" x="28" y="64" font-size="20" font-weight="700" fill="#F5EEFC">monetis-backend</text>
-    <text class="fade" style="--d:0.10s" x="602" y="58" text-anchor="end" font-size="16" font-weight="700" fill="#A855F7">↗</text>
-    <text class="fade" style="--d:0.22s" x="28" y="96" font-size="13.5" font-weight="400" fill="#9E8CB5">Personal finance REST API &amp; architecture lab built with</text>
-<text class="fade" style="--d:0.30s" x="28" y="118" font-size="13.5" font-weight="400" fill="#9E8CB5">ASP.NET Core &amp; SQL Server.</text>
+    <rect class="pop" style="--d:0.12s" x="28" y="26" width="9" height="9" rx="2" fill="#5A163E"/><rect class="pop" style="--d:0.18s" x="42" y="26" width="9" height="9" rx="2" fill="#981662"/><rect class="pop" style="--d:0.24s" x="56" y="26" width="9" height="9" rx="2" fill="#E4118C"/><rect class="pop" style="--d:0.30s" x="70" y="26" width="9" height="9" rx="2" fill="#F745AD"/>
+    <text class="fade" style="--d:0.10s" x="28" y="64" font-size="20" font-weight="700" fill="#F8EDF3">monetis-backend</text>
+    <text class="fade" style="--d:0.10s" x="602" y="58" text-anchor="end" font-size="16" font-weight="700" fill="#F434A4">↗</text>
+    <text class="fade" style="--d:0.22s" x="28" y="96" font-size="13.5" font-weight="400" fill="#B992A9">Personal finance REST API &amp; architecture lab built with</text>
+<text class="fade" style="--d:0.30s" x="28" y="118" font-size="13.5" font-weight="400" fill="#B992A9">ASP.NET Core &amp; SQL Server.</text>
     <g class="fade" style="--d:0.30s">
-      <rect x="28" y="152" width="11" height="11" rx="3" fill="#A855F7"/>
-      <text x="46" y="162" font-size="12.5" font-weight="700" fill="#F5EEFC">C#</text>
+      <rect x="28" y="152" width="11" height="11" rx="3" fill="#F434A4"/>
+      <text x="46" y="162" font-size="12.5" font-weight="700" fill="#F8EDF3">C#</text>
     </g>
     
       <g class="pop" style="--d:0.44s">
-        <rect x="508" y="146" width="94" height="24" rx="5" fill="#1B1229" stroke="#291C3D" stroke-width="1"/>
-        <text x="555" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#F5EEFC">SQL Server</text>
+        <rect x="508" y="146" width="94" height="24" rx="5" fill="#291420" stroke="#3C1B2E" stroke-width="1"/>
+        <text x="555" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#F8EDF3">SQL Server</text>
       </g>
     
       <g class="pop" style="--d:0.38s">
-        <rect x="390.8" y="146" width="109.19999999999999" height="24" rx="5" fill="#1B1229" stroke="#291C3D" stroke-width="1"/>
-        <text x="445.4" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#F5EEFC">ASP.NET Core</text>
+        <rect x="390.8" y="146" width="109.19999999999999" height="24" rx="5" fill="#291420" stroke="#3C1B2E" stroke-width="1"/>
+        <text x="445.4" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#F8EDF3">ASP.NET Core</text>
       </g>
     
       <g class="pop" style="--d:0.32s">
-        <rect x="243.20000000000002" y="146" width="139.6" height="24" rx="5" fill="#1B1229" stroke="#291C3D" stroke-width="1"/>
-        <text x="313" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#F5EEFC">Architecture Lab</text>
+        <rect x="243.20000000000002" y="146" width="139.6" height="24" rx="5" fill="#291420" stroke="#3C1B2E" stroke-width="1"/>
+        <text x="313" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#F8EDF3">Architecture Lab</text>
       </g>
     
   

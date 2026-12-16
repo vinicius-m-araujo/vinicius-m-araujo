@@ -63,50 +63,50 @@
   }
 
   @keyframes sp-pop {
-    0% { opacity: 0; transform: scale(0.25); }
-    4% { opacity: 1; transform: scale(1.06); }
-    6%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.25); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 75% { opacity: 0; transform: scale(0.25); }
+    80% { opacity: 1; transform: scale(1.06); }
+    83%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-fade {
-    0% { opacity: 0; transform: translateY(4px); }
-    5%, 84% { opacity: 1; transform: translateY(0); }
-    90%, 100% { opacity: 0; transform: translateY(4px); }
+    0%, 66% { opacity: 1; transform: translateY(0); }
+    72%, 75% { opacity: 0; transform: translateY(4px); }
+    82%, 100% { opacity: 1; transform: translateY(0); }
   }
   @keyframes sp-flip {
-    0% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
-    5%, 84% { opacity: 1; transform: scaleX(1) scaleY(1); }
-    90%, 100% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    0%, 66% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    72%, 75% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    82%, 100% { opacity: 1; transform: scaleX(1) scaleY(1); }
   }
   @keyframes sp-drop {
-    0% { opacity: 0; transform: translateY(-20px) scale(0.85); }
-    5%, 84% { opacity: 1; transform: translateY(0) scale(1); }
-    90%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+    0%, 66% { opacity: 1; transform: translateY(0) scale(1); }
+    72%, 75% { opacity: 0; transform: translateY(-18px) scale(0.85); }
+    82%, 100% { opacity: 1; transform: translateY(0) scale(1); }
   }
   @keyframes sp-sweep {
-    0%, 18% { opacity: 0; }
-    24% { opacity: 0.65; }
-    32%, 100% { opacity: 0; }
+    0%, 82% { opacity: 0; }
+    86% { opacity: 0.65; }
+    91%, 100% { opacity: 0; }
   }
   @keyframes sp-streak {
-    0%, 16% { opacity: 0; transform: scale(0.5); }
-    21%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.5); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 77% { opacity: 0; transform: scale(0.5); }
+    84%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-line {
-    0% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
-    16%, 84% { stroke-dashoffset: 0; opacity: 1; }
-    91%, 100% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    0%, 66% { stroke-dashoffset: 0; opacity: 1; }
+    72%, 75% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    86%, 100% { stroke-dashoffset: 0; opacity: 1; }
   }
   @keyframes sp-noise {
-    0% { opacity: 0.85; }
-    9%, 86% { opacity: 0; }
-    93%, 100% { opacity: 0.85; }
+    0%, 73% { opacity: 0; }
+    76% { opacity: 0.85; }
+    82%, 100% { opacity: 0; }
   }
   @keyframes sp-after-bar {
-    0%, 18% { opacity: 0; transform: translateX(-6px); }
-    23%, 84% { opacity: 1; transform: translateX(0); }
-    90%, 100% { opacity: 0; transform: translateX(-6px); }
+    0%, 66% { opacity: 1; transform: translateX(0); }
+    72%, 82% { opacity: 0; transform: translateX(-6px); }
+    87%, 100% { opacity: 1; transform: translateX(0); }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -129,14 +129,14 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="379" height="75" rx="12" fill="#F8F4FC" stroke="#E0D0F0" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="379" height="75" rx="12" fill="#FBF4F8" stroke="#E9C9DB" stroke-width="1"/>
   
     <g class="flip" style="--d:0.38s">
-      <rect x="18" y="18" width="40" height="40" rx="8" fill="#ECE3F6" stroke="#E0D0F0" stroke-width="1"/>
-      <g transform="translate(26, 26) scale(1.0000)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#7C3AED"/></g>
-      <text x="74" y="44" font-size="16" font-weight="700" fill="#1A0E29">Email</text>
-      <rect x="326" y="33" width="10" height="10" rx="2.5" fill="#A97CED"/>
-      <text x="356" y="44" text-anchor="end" font-size="15" font-weight="700" fill="#7C3AED">↗</text>
+      <rect x="18" y="18" width="40" height="40" rx="8" fill="#F1DFEA" stroke="#E9C9DB" stroke-width="1"/>
+      <g transform="translate(26, 26) scale(1.0000)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#C3137A"/></g>
+      <text x="74" y="44" font-size="16" font-weight="700" fill="#290F1E">Email</text>
+      <rect x="326" y="33" width="10" height="10" rx="2.5" fill="#EA3EA2"/>
+      <text x="356" y="44" text-anchor="end" font-size="15" font-weight="700" fill="#C3137A">↗</text>
     </g>
   
 </svg>

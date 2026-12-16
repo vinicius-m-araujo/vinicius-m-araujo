@@ -63,50 +63,50 @@
   }
 
   @keyframes sp-pop {
-    0% { opacity: 0; transform: scale(0.25); }
-    4% { opacity: 1; transform: scale(1.06); }
-    6%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.25); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 75% { opacity: 0; transform: scale(0.25); }
+    80% { opacity: 1; transform: scale(1.06); }
+    83%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-fade {
-    0% { opacity: 0; transform: translateY(4px); }
-    5%, 84% { opacity: 1; transform: translateY(0); }
-    90%, 100% { opacity: 0; transform: translateY(4px); }
+    0%, 66% { opacity: 1; transform: translateY(0); }
+    72%, 75% { opacity: 0; transform: translateY(4px); }
+    82%, 100% { opacity: 1; transform: translateY(0); }
   }
   @keyframes sp-flip {
-    0% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
-    5%, 84% { opacity: 1; transform: scaleX(1) scaleY(1); }
-    90%, 100% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    0%, 66% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    72%, 75% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    82%, 100% { opacity: 1; transform: scaleX(1) scaleY(1); }
   }
   @keyframes sp-drop {
-    0% { opacity: 0; transform: translateY(-20px) scale(0.85); }
-    5%, 84% { opacity: 1; transform: translateY(0) scale(1); }
-    90%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+    0%, 66% { opacity: 1; transform: translateY(0) scale(1); }
+    72%, 75% { opacity: 0; transform: translateY(-18px) scale(0.85); }
+    82%, 100% { opacity: 1; transform: translateY(0) scale(1); }
   }
   @keyframes sp-sweep {
-    0%, 18% { opacity: 0; }
-    24% { opacity: 0.65; }
-    32%, 100% { opacity: 0; }
+    0%, 82% { opacity: 0; }
+    86% { opacity: 0.65; }
+    91%, 100% { opacity: 0; }
   }
   @keyframes sp-streak {
-    0%, 16% { opacity: 0; transform: scale(0.5); }
-    21%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.5); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 77% { opacity: 0; transform: scale(0.5); }
+    84%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-line {
-    0% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
-    16%, 84% { stroke-dashoffset: 0; opacity: 1; }
-    91%, 100% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    0%, 66% { stroke-dashoffset: 0; opacity: 1; }
+    72%, 75% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    86%, 100% { stroke-dashoffset: 0; opacity: 1; }
   }
   @keyframes sp-noise {
-    0% { opacity: 0.85; }
-    9%, 86% { opacity: 0; }
-    93%, 100% { opacity: 0.85; }
+    0%, 73% { opacity: 0; }
+    76% { opacity: 0.85; }
+    82%, 100% { opacity: 0; }
   }
   @keyframes sp-after-bar {
-    0%, 18% { opacity: 0; transform: translateX(-6px); }
-    23%, 84% { opacity: 1; transform: translateX(0); }
-    90%, 100% { opacity: 0; transform: translateX(-6px); }
+    0%, 66% { opacity: 1; transform: translateX(0); }
+    72%, 82% { opacity: 0; transform: translateX(-6px); }
+    87%, 100% { opacity: 1; transform: translateX(0); }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -129,14 +129,14 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="379" height="75" rx="12" fill="#0E0916" stroke="#291C3D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="379" height="75" rx="12" fill="#150A10" stroke="#3C1B2E" stroke-width="1"/>
   
     <g class="flip" style="--d:0.10s">
-      <rect x="18" y="18" width="40" height="40" rx="8" fill="#1B1229" stroke="#291C3D" stroke-width="1"/>
-      <g transform="translate(26, 26) scale(1.0000)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#A855F7"/></g>
-      <text x="74" y="44" font-size="16" font-weight="700" fill="#F5EEFC">GitHub</text>
-      <rect x="326" y="33" width="10" height="10" rx="2.5" fill="#642BA8"/>
-      <text x="356" y="44" text-anchor="end" font-size="15" font-weight="700" fill="#A855F7">↗</text>
+      <rect x="18" y="18" width="40" height="40" rx="8" fill="#291420" stroke="#3C1B2E" stroke-width="1"/>
+      <g transform="translate(26, 26) scale(1.0000)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#F434A4"/></g>
+      <text x="74" y="44" font-size="16" font-weight="700" fill="#F8EDF3">GitHub</text>
+      <rect x="326" y="33" width="10" height="10" rx="2.5" fill="#981662"/>
+      <text x="356" y="44" text-anchor="end" font-size="15" font-weight="700" fill="#F434A4">↗</text>
     </g>
   
 </svg>

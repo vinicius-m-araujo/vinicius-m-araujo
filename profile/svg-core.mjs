@@ -108,50 +108,50 @@ export const BASE_ANIMATION_CSS = `
   }
 
   @keyframes sp-pop {
-    0% { opacity: 0; transform: scale(0.25); }
-    4% { opacity: 1; transform: scale(1.06); }
-    6%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.25); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 75% { opacity: 0; transform: scale(0.25); }
+    80% { opacity: 1; transform: scale(1.06); }
+    83%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-fade {
-    0% { opacity: 0; transform: translateY(4px); }
-    5%, 84% { opacity: 1; transform: translateY(0); }
-    90%, 100% { opacity: 0; transform: translateY(4px); }
+    0%, 66% { opacity: 1; transform: translateY(0); }
+    72%, 75% { opacity: 0; transform: translateY(4px); }
+    82%, 100% { opacity: 1; transform: translateY(0); }
   }
   @keyframes sp-flip {
-    0% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
-    5%, 84% { opacity: 1; transform: scaleX(1) scaleY(1); }
-    90%, 100% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    0%, 66% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    72%, 75% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    82%, 100% { opacity: 1; transform: scaleX(1) scaleY(1); }
   }
   @keyframes sp-drop {
-    0% { opacity: 0; transform: translateY(-20px) scale(0.85); }
-    5%, 84% { opacity: 1; transform: translateY(0) scale(1); }
-    90%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+    0%, 66% { opacity: 1; transform: translateY(0) scale(1); }
+    72%, 75% { opacity: 0; transform: translateY(-18px) scale(0.85); }
+    82%, 100% { opacity: 1; transform: translateY(0) scale(1); }
   }
   @keyframes sp-sweep {
-    0%, 18% { opacity: 0; }
-    24% { opacity: 0.65; }
-    32%, 100% { opacity: 0; }
+    0%, 82% { opacity: 0; }
+    86% { opacity: 0.65; }
+    91%, 100% { opacity: 0; }
   }
   @keyframes sp-streak {
-    0%, 16% { opacity: 0; transform: scale(0.5); }
-    21%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.5); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 77% { opacity: 0; transform: scale(0.5); }
+    84%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-line {
-    0% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
-    16%, 84% { stroke-dashoffset: 0; opacity: 1; }
-    91%, 100% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    0%, 66% { stroke-dashoffset: 0; opacity: 1; }
+    72%, 75% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    86%, 100% { stroke-dashoffset: 0; opacity: 1; }
   }
   @keyframes sp-noise {
-    0% { opacity: 0.85; }
-    9%, 86% { opacity: 0; }
-    93%, 100% { opacity: 0.85; }
+    0%, 73% { opacity: 0; }
+    76% { opacity: 0.85; }
+    82%, 100% { opacity: 0; }
   }
   @keyframes sp-after-bar {
-    0%, 18% { opacity: 0; transform: translateX(-6px); }
-    23%, 84% { opacity: 1; transform: translateX(0); }
-    90%, 100% { opacity: 0; transform: translateX(-6px); }
+    0%, 66% { opacity: 1; transform: translateX(0); }
+    72%, 82% { opacity: 0; transform: translateX(-6px); }
+    87%, 100% { opacity: 1; transform: translateX(0); }
   }
 
   @media (prefers-reduced-motion: reduce) {

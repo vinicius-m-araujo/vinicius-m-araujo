@@ -63,50 +63,50 @@
   }
 
   @keyframes sp-pop {
-    0% { opacity: 0; transform: scale(0.25); }
-    4% { opacity: 1; transform: scale(1.06); }
-    6%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.25); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 75% { opacity: 0; transform: scale(0.25); }
+    80% { opacity: 1; transform: scale(1.06); }
+    83%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-fade {
-    0% { opacity: 0; transform: translateY(4px); }
-    5%, 84% { opacity: 1; transform: translateY(0); }
-    90%, 100% { opacity: 0; transform: translateY(4px); }
+    0%, 66% { opacity: 1; transform: translateY(0); }
+    72%, 75% { opacity: 0; transform: translateY(4px); }
+    82%, 100% { opacity: 1; transform: translateY(0); }
   }
   @keyframes sp-flip {
-    0% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
-    5%, 84% { opacity: 1; transform: scaleX(1) scaleY(1); }
-    90%, 100% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    0%, 66% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    72%, 75% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    82%, 100% { opacity: 1; transform: scaleX(1) scaleY(1); }
   }
   @keyframes sp-drop {
-    0% { opacity: 0; transform: translateY(-20px) scale(0.85); }
-    5%, 84% { opacity: 1; transform: translateY(0) scale(1); }
-    90%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+    0%, 66% { opacity: 1; transform: translateY(0) scale(1); }
+    72%, 75% { opacity: 0; transform: translateY(-18px) scale(0.85); }
+    82%, 100% { opacity: 1; transform: translateY(0) scale(1); }
   }
   @keyframes sp-sweep {
-    0%, 18% { opacity: 0; }
-    24% { opacity: 0.65; }
-    32%, 100% { opacity: 0; }
+    0%, 82% { opacity: 0; }
+    86% { opacity: 0.65; }
+    91%, 100% { opacity: 0; }
   }
   @keyframes sp-streak {
-    0%, 16% { opacity: 0; transform: scale(0.5); }
-    21%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.5); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 77% { opacity: 0; transform: scale(0.5); }
+    84%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-line {
-    0% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
-    16%, 84% { stroke-dashoffset: 0; opacity: 1; }
-    91%, 100% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    0%, 66% { stroke-dashoffset: 0; opacity: 1; }
+    72%, 75% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    86%, 100% { stroke-dashoffset: 0; opacity: 1; }
   }
   @keyframes sp-noise {
-    0% { opacity: 0.85; }
-    9%, 86% { opacity: 0; }
-    93%, 100% { opacity: 0.85; }
+    0%, 73% { opacity: 0; }
+    76% { opacity: 0.85; }
+    82%, 100% { opacity: 0; }
   }
   @keyframes sp-after-bar {
-    0%, 18% { opacity: 0; transform: translateX(-6px); }
-    23%, 84% { opacity: 1; transform: translateX(0); }
-    90%, 100% { opacity: 0; transform: translateX(-6px); }
+    0%, 66% { opacity: 1; transform: translateX(0); }
+    72%, 82% { opacity: 0; transform: translateX(-6px); }
+    87%, 100% { opacity: 1; transform: translateX(0); }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -129,39 +129,39 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="269" rx="12" fill="#0E0916" stroke="#291C3D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="269" rx="12" fill="#150A10" stroke="#3C1B2E" stroke-width="1"/>
   
-    <rect x="28" y="24" width="10" height="10" rx="2.5" fill="#A855F7"/>
-<text x="46" y="33.5" font-size="13" font-weight="700" fill="#F5EEFC">about</text>
-<text x="97" y="33.5" font-size="12" font-weight="400" fill="#9E8CB5">git log --graph</text>
-    <line class="branch-line" style="--len:126" stroke-dasharray="126" x1="44" y1="78" x2="44" y2="204" stroke="#A855F7" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="28" y="24" width="10" height="10" rx="2.5" fill="#F434A4"/>
+<text x="46" y="33.5" font-size="13" font-weight="700" fill="#F8EDF3">about</text>
+<text x="97" y="33.5" font-size="12" font-weight="400" fill="#B992A9">git log --graph</text>
+    <line class="branch-line" style="--len:126" stroke-dasharray="126" x1="44" y1="78" x2="44" y2="204" stroke="#F434A4" stroke-width="2.5" stroke-linecap="round"/>
     
-      <circle class="pop" style="--d:0.18s" cx="44" cy="78" r="5.5" fill="#A855F7" stroke="#0E0916" stroke-width="2"/>
-      <text class="fade" style="--d:0.18s" x="66" y="82" font-size="13" font-weight="400" fill="#9E8CB5">bda5565</text>
-      <text class="fade" style="--d:0.18s" x="138" y="82" font-size="13" font-weight="700" fill="#A855F7">(HEAD -&gt; main)</text>
-      <text class="fade" style="--d:0.18s" x="270" y="82" font-size="14" font-weight="700" fill="#F5EEFC">evolving monetis-backend (architecture lab) &amp; monetis-web</text>
-      <text class="fade" style="--d:0.18s" x="1248" y="82" text-anchor="end" font-size="13" font-weight="400" fill="#9E8CB5">today</text>
-    
-
-      <circle class="pop" style="--d:0.42s" cx="44" cy="120" r="5.5" fill="#8B42E5" stroke="#0E0916" stroke-width="2"/>
-      <text class="fade" style="--d:0.42s" x="66" y="124" font-size="13" font-weight="400" fill="#9E8CB5">42ff869</text>
-      
-      <text class="fade" style="--d:0.42s" x="142" y="124" font-size="14" font-weight="400" fill="#F5EEFC">exploring Go systems &amp; Windows tooling in focus-guard</text>
-      <text class="fade" style="--d:0.42s" x="1248" y="124" text-anchor="end" font-size="13" font-weight="400" fill="#9E8CB5">this week</text>
+      <circle class="pop" style="--d:0.18s" cx="44" cy="78" r="5.5" fill="#F434A4" stroke="#150A10" stroke-width="2"/>
+      <text class="fade" style="--d:0.18s" x="66" y="82" font-size="13" font-weight="400" fill="#B992A9">bda5565</text>
+      <text class="fade" style="--d:0.18s" x="138" y="82" font-size="13" font-weight="700" fill="#F434A4">(HEAD -&gt; main)</text>
+      <text class="fade" style="--d:0.18s" x="270" y="82" font-size="14" font-weight="700" fill="#F8EDF3">evolving monetis-backend (architecture lab) &amp; monetis-web</text>
+      <text class="fade" style="--d:0.18s" x="1248" y="82" text-anchor="end" font-size="13" font-weight="400" fill="#B992A9">today</text>
     
 
-      <circle class="pop" style="--d:0.66s" cx="44" cy="162" r="5.5" fill="#8B42E5" stroke="#0E0916" stroke-width="2"/>
-      <text class="fade" style="--d:0.66s" x="66" y="166" font-size="13" font-weight="400" fill="#9E8CB5">efcd546</text>
+      <circle class="pop" style="--d:0.42s" cx="44" cy="120" r="5.5" fill="#E4118C" stroke="#150A10" stroke-width="2"/>
+      <text class="fade" style="--d:0.42s" x="66" y="124" font-size="13" font-weight="400" fill="#B992A9">42ff869</text>
       
-      <text class="fade" style="--d:0.66s" x="142" y="166" font-size="14" font-weight="400" fill="#F5EEFC">shipped PromoBot (.NET 10 + MTProto) for real-time deal alerts</text>
-      <text class="fade" style="--d:0.66s" x="1248" y="166" text-anchor="end" font-size="13" font-weight="400" fill="#9E8CB5">last month</text>
+      <text class="fade" style="--d:0.42s" x="142" y="124" font-size="14" font-weight="400" fill="#F8EDF3">exploring Go systems &amp; Windows tooling in focus-guard</text>
+      <text class="fade" style="--d:0.42s" x="1248" y="124" text-anchor="end" font-size="13" font-weight="400" fill="#B992A9">this week</text>
     
 
-      <circle class="pop" style="--d:0.90s" cx="44" cy="204" r="5.5" fill="#8B42E5" stroke="#0E0916" stroke-width="2"/>
-      <text class="fade" style="--d:0.90s" x="66" y="208" font-size="13" font-weight="400" fill="#9E8CB5">216453c</text>
+      <circle class="pop" style="--d:0.66s" cx="44" cy="162" r="5.5" fill="#E4118C" stroke="#150A10" stroke-width="2"/>
+      <text class="fade" style="--d:0.66s" x="66" y="166" font-size="13" font-weight="400" fill="#B992A9">efcd546</text>
       
-      <text class="fade" style="--d:0.90s" x="142" y="208" font-size="14" font-weight="400" fill="#F5EEFC">init: .NET, C# &amp; distributed systems journey</text>
-      <text class="fade" style="--d:0.90s" x="1248" y="208" text-anchor="end" font-size="13" font-weight="400" fill="#9E8CB5">2024</text>
+      <text class="fade" style="--d:0.66s" x="142" y="166" font-size="14" font-weight="400" fill="#F8EDF3">shipped PromoBot (.NET 10 + MTProto) for real-time deal alerts</text>
+      <text class="fade" style="--d:0.66s" x="1248" y="166" text-anchor="end" font-size="13" font-weight="400" fill="#B992A9">last month</text>
+    
+
+      <circle class="pop" style="--d:0.90s" cx="44" cy="204" r="5.5" fill="#E4118C" stroke="#150A10" stroke-width="2"/>
+      <text class="fade" style="--d:0.90s" x="66" y="208" font-size="13" font-weight="400" fill="#B992A9">216453c</text>
+      
+      <text class="fade" style="--d:0.90s" x="142" y="208" font-size="14" font-weight="400" fill="#F8EDF3">init: .NET, C# &amp; distributed systems journey</text>
+      <text class="fade" style="--d:0.90s" x="1248" y="208" text-anchor="end" font-size="13" font-weight="400" fill="#B992A9">2024</text>
     
   
 </svg>

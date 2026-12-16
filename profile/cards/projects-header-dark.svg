@@ -63,50 +63,50 @@
   }
 
   @keyframes sp-pop {
-    0% { opacity: 0; transform: scale(0.25); }
-    4% { opacity: 1; transform: scale(1.06); }
-    6%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.25); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 75% { opacity: 0; transform: scale(0.25); }
+    80% { opacity: 1; transform: scale(1.06); }
+    83%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-fade {
-    0% { opacity: 0; transform: translateY(4px); }
-    5%, 84% { opacity: 1; transform: translateY(0); }
-    90%, 100% { opacity: 0; transform: translateY(4px); }
+    0%, 66% { opacity: 1; transform: translateY(0); }
+    72%, 75% { opacity: 0; transform: translateY(4px); }
+    82%, 100% { opacity: 1; transform: translateY(0); }
   }
   @keyframes sp-flip {
-    0% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
-    5%, 84% { opacity: 1; transform: scaleX(1) scaleY(1); }
-    90%, 100% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    0%, 66% { opacity: 1; transform: scaleX(1) scaleY(1); }
+    72%, 75% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
+    82%, 100% { opacity: 1; transform: scaleX(1) scaleY(1); }
   }
   @keyframes sp-drop {
-    0% { opacity: 0; transform: translateY(-20px) scale(0.85); }
-    5%, 84% { opacity: 1; transform: translateY(0) scale(1); }
-    90%, 100% { opacity: 0; transform: translateY(-10px) scale(0.85); }
+    0%, 66% { opacity: 1; transform: translateY(0) scale(1); }
+    72%, 75% { opacity: 0; transform: translateY(-18px) scale(0.85); }
+    82%, 100% { opacity: 1; transform: translateY(0) scale(1); }
   }
   @keyframes sp-sweep {
-    0%, 18% { opacity: 0; }
-    24% { opacity: 0.65; }
-    32%, 100% { opacity: 0; }
+    0%, 82% { opacity: 0; }
+    86% { opacity: 0.65; }
+    91%, 100% { opacity: 0; }
   }
   @keyframes sp-streak {
-    0%, 16% { opacity: 0; transform: scale(0.5); }
-    21%, 84% { opacity: 1; transform: scale(1); }
-    90%, 100% { opacity: 0; transform: scale(0.5); }
+    0%, 66% { opacity: 1; transform: scale(1); }
+    72%, 77% { opacity: 0; transform: scale(0.5); }
+    84%, 100% { opacity: 1; transform: scale(1); }
   }
   @keyframes sp-line {
-    0% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
-    16%, 84% { stroke-dashoffset: 0; opacity: 1; }
-    91%, 100% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    0%, 66% { stroke-dashoffset: 0; opacity: 1; }
+    72%, 75% { stroke-dashoffset: var(--len, 160); opacity: 0.25; }
+    86%, 100% { stroke-dashoffset: 0; opacity: 1; }
   }
   @keyframes sp-noise {
-    0% { opacity: 0.85; }
-    9%, 86% { opacity: 0; }
-    93%, 100% { opacity: 0.85; }
+    0%, 73% { opacity: 0; }
+    76% { opacity: 0.85; }
+    82%, 100% { opacity: 0; }
   }
   @keyframes sp-after-bar {
-    0%, 18% { opacity: 0; transform: translateX(-6px); }
-    23%, 84% { opacity: 1; transform: translateX(0); }
-    90%, 100% { opacity: 0; transform: translateX(-6px); }
+    0%, 66% { opacity: 1; transform: translateX(0); }
+    72%, 82% { opacity: 0; transform: translateX(-6px); }
+    87%, 100% { opacity: 1; transform: translateX(0); }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -129,13 +129,13 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="63" rx="12" fill="#0E0916" stroke="#291C3D" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="63" rx="12" fill="#150A10" stroke="#3C1B2E" stroke-width="1"/>
   
-    <rect x="28" y="26" width="10" height="10" rx="2.5" fill="#A855F7"/>
-<text x="46" y="35.5" font-size="13" font-weight="700" fill="#F5EEFC">projects</text>
-<text x="121.6" y="35.5" font-size="12" font-weight="400" fill="#9E8CB5">featured repositories (4)</text>
+    <rect x="28" y="26" width="10" height="10" rx="2.5" fill="#F434A4"/>
+<text x="46" y="35.5" font-size="13" font-weight="700" fill="#F8EDF3">projects</text>
+<text x="121.6" y="35.5" font-size="12" font-weight="400" fill="#B992A9">featured repositories (4)</text>
     <g class="fade" style="--d:0.2s">
-      <rect x="1196" y="27" width="10" height="10" rx="2.5" fill="#3B1D63"/><rect x="1211" y="27" width="10" height="10" rx="2.5" fill="#642BA8"/><rect x="1226" y="27" width="10" height="10" rx="2.5" fill="#8B42E5"/><rect x="1241" y="27" width="10" height="10" rx="2.5" fill="#B56EFF"/>
+      <rect x="1196" y="27" width="10" height="10" rx="2.5" fill="#5A163E"/><rect x="1211" y="27" width="10" height="10" rx="2.5" fill="#981662"/><rect x="1226" y="27" width="10" height="10" rx="2.5" fill="#E4118C"/><rect x="1241" y="27" width="10" height="10" rx="2.5" fill="#F745AD"/>
     </g>
   
 </svg>
