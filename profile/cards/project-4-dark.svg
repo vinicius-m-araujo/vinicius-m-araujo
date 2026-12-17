@@ -129,31 +129,31 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="629" height="194" rx="12" fill="#150A10" stroke="#3C1B2E" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="629" height="194" rx="12" fill="#09130D" stroke="#1B3524" stroke-width="1"/>
   
-    <rect class="pop" style="--d:0.54s" x="28" y="26" width="9" height="9" rx="2" fill="#5A163E"/><rect class="pop" style="--d:0.60s" x="42" y="26" width="9" height="9" rx="2" fill="#981662"/><rect class="pop" style="--d:0.66s" x="56" y="26" width="9" height="9" rx="2" fill="#E4118C"/><rect class="pop" style="--d:0.72s" x="70" y="26" width="9" height="9" rx="2" fill="#F745AD"/>
-    <text x="28" y="64" font-size="20" font-weight="700" fill="#F8EDF3">PromoBot</text>
-    <text class="pop" style="--d:0.52s" x="602" y="58" text-anchor="end" font-size="16" font-weight="700" fill="#F434A4">↗</text>
-    <text class="fade" style="--d:0.64s" x="28" y="96" font-size="13.5" font-weight="400" fill="#B992A9">Real-time Telegram deals monitor using .NET 10, EF Core</text>
-<text class="fade" style="--d:0.72s" x="28" y="118" font-size="13.5" font-weight="400" fill="#B992A9">&amp; MTProto.</text>
+    <rect class="pop" style="--d:0.54s" x="28" y="26" width="9" height="9" rx="2" fill="#0E4429"/><rect class="pop" style="--d:0.60s" x="42" y="26" width="9" height="9" rx="2" fill="#006D32"/><rect class="pop" style="--d:0.66s" x="56" y="26" width="9" height="9" rx="2" fill="#26A641"/><rect class="pop" style="--d:0.72s" x="70" y="26" width="9" height="9" rx="2" fill="#39D353"/>
+    <text x="28" y="64" font-size="20" font-weight="700" fill="#EDF9F0">PromoBot</text>
+    <text class="pop" style="--d:0.52s" x="602" y="58" text-anchor="end" font-size="16" font-weight="700" fill="#39D353">↗</text>
+    <text class="fade" style="--d:0.64s" x="28" y="96" font-size="13.5" font-weight="400" fill="#85A78F">Real-time Telegram deals monitor using .NET 10, EF Core</text>
+<text class="fade" style="--d:0.72s" x="28" y="118" font-size="13.5" font-weight="400" fill="#85A78F">&amp; MTProto.</text>
     <g>
-      <rect class="pop" style="--d:0.67s" x="28" y="152" width="11" height="11" rx="3" fill="#F434A4"/>
-      <text x="46" y="162" font-size="12.5" font-weight="700" fill="#F8EDF3">C#</text>
+      <rect class="pop" style="--d:0.67s" x="28" y="152" width="11" height="11" rx="3" fill="#39D353"/>
+      <text x="46" y="162" font-size="12.5" font-weight="700" fill="#EDF9F0">C#</text>
     </g>
     
       <g class="pop" style="--d:0.86s">
-        <rect x="523.2" y="146" width="78.8" height="24" rx="5" fill="#291420" stroke="#3C1B2E" stroke-width="1"/>
-        <text x="562.6" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#F8EDF3">Telegram</text>
+        <rect x="523.2" y="146" width="78.8" height="24" rx="5" fill="#14241A" stroke="#1B3524" stroke-width="1"/>
+        <text x="562.6" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#EDF9F0">Telegram</text>
       </g>
     
       <g class="pop" style="--d:0.80s">
-        <rect x="444.00000000000006" y="146" width="71.19999999999999" height="24" rx="5" fill="#291420" stroke="#3C1B2E" stroke-width="1"/>
-        <text x="479.6" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#F8EDF3">EF Core</text>
+        <rect x="444.00000000000006" y="146" width="71.19999999999999" height="24" rx="5" fill="#14241A" stroke="#1B3524" stroke-width="1"/>
+        <text x="479.6" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#EDF9F0">EF Core</text>
       </g>
     
       <g class="pop" style="--d:0.74s">
-        <rect x="372.4000000000001" y="146" width="63.599999999999994" height="24" rx="5" fill="#291420" stroke="#3C1B2E" stroke-width="1"/>
-        <text x="404.2000000000001" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#F8EDF3">NET 10</text>
+        <rect x="372.4000000000001" y="146" width="63.599999999999994" height="24" rx="5" fill="#14241A" stroke="#1B3524" stroke-width="1"/>
+        <text x="404.2000000000001" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#EDF9F0">NET 10</text>
       </g>
     
   

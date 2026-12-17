@@ -129,31 +129,31 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="629" height="194" rx="12" fill="#FBF4F8" stroke="#E9C9DB" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="629" height="194" rx="12" fill="#F3FAF5" stroke="#CBE5D3" stroke-width="1"/>
   
-    <rect class="pop" style="--d:0.26s" x="28" y="26" width="9" height="9" rx="2" fill="#EE96C9"/><rect class="pop" style="--d:0.32s" x="42" y="26" width="9" height="9" rx="2" fill="#EA3EA2"/><rect class="pop" style="--d:0.38s" x="56" y="26" width="9" height="9" rx="2" fill="#CA127D"/><rect class="pop" style="--d:0.44s" x="70" y="26" width="9" height="9" rx="2" fill="#860952"/>
-    <text x="28" y="64" font-size="20" font-weight="700" fill="#290F1E">monetis-web</text>
-    <text class="pop" style="--d:0.24s" x="602" y="58" text-anchor="end" font-size="16" font-weight="700" fill="#C3137A">↗</text>
-    <text class="fade" style="--d:0.36s" x="28" y="96" font-size="13.5" font-weight="400" fill="#7C506A">Personal finance web client crafted with Angular 21 and</text>
-<text class="fade" style="--d:0.44s" x="28" y="118" font-size="13.5" font-weight="400" fill="#7C506A">TypeScript.</text>
+    <rect class="pop" style="--d:0.26s" x="28" y="26" width="9" height="9" rx="2" fill="#A7E3B8"/><rect class="pop" style="--d:0.32s" x="42" y="26" width="9" height="9" rx="2" fill="#58C87B"/><rect class="pop" style="--d:0.38s" x="56" y="26" width="9" height="9" rx="2" fill="#239A44"/><rect class="pop" style="--d:0.44s" x="70" y="26" width="9" height="9" rx="2" fill="#116329"/>
+    <text x="28" y="64" font-size="20" font-weight="700" fill="#0D2014">monetis-web</text>
+    <text class="pop" style="--d:0.24s" x="602" y="58" text-anchor="end" font-size="16" font-weight="700" fill="#1F9D45">↗</text>
+    <text class="fade" style="--d:0.36s" x="28" y="96" font-size="13.5" font-weight="400" fill="#4E6E58">Personal finance web client crafted with Angular 21 and</text>
+<text class="fade" style="--d:0.44s" x="28" y="118" font-size="13.5" font-weight="400" fill="#4E6E58">TypeScript.</text>
     <g>
-      <rect class="pop" style="--d:0.39s" x="28" y="152" width="11" height="11" rx="3" fill="#C3137A"/>
-      <text x="46" y="162" font-size="12.5" font-weight="700" fill="#290F1E">TypeScript</text>
+      <rect class="pop" style="--d:0.39s" x="28" y="152" width="11" height="11" rx="3" fill="#1F9D45"/>
+      <text x="46" y="162" font-size="12.5" font-weight="700" fill="#0D2014">TypeScript</text>
     </g>
     
       <g class="pop" style="--d:0.58s">
-        <rect x="523.2" y="146" width="78.8" height="24" rx="5" fill="#F1DFEA" stroke="#E9C9DB" stroke-width="1"/>
-        <text x="562.6" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#290F1E">Frontend</text>
+        <rect x="523.2" y="146" width="78.8" height="24" rx="5" fill="#E1EFE5" stroke="#CBE5D3" stroke-width="1"/>
+        <text x="562.6" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#0D2014">Frontend</text>
       </g>
     
       <g class="pop" style="--d:0.52s">
-        <rect x="461.20000000000005" y="146" width="54" height="24" rx="5" fill="#F1DFEA" stroke="#E9C9DB" stroke-width="1"/>
-        <text x="488.20000000000005" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#290F1E">SCSS</text>
+        <rect x="461.20000000000005" y="146" width="54" height="24" rx="5" fill="#E1EFE5" stroke="#CBE5D3" stroke-width="1"/>
+        <text x="488.20000000000005" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#0D2014">SCSS</text>
       </g>
     
       <g class="pop" style="--d:0.46s">
-        <rect x="382.00000000000006" y="146" width="71.19999999999999" height="24" rx="5" fill="#F1DFEA" stroke="#E9C9DB" stroke-width="1"/>
-        <text x="417.6" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#290F1E">Angular</text>
+        <rect x="382.00000000000006" y="146" width="71.19999999999999" height="24" rx="5" fill="#E1EFE5" stroke="#CBE5D3" stroke-width="1"/>
+        <text x="417.6" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#0D2014">Angular</text>
       </g>
     
   

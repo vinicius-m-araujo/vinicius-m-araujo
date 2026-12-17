@@ -129,39 +129,39 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="269" rx="12" fill="#FBF4F8" stroke="#E9C9DB" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="269" rx="12" fill="#F3FAF5" stroke="#CBE5D3" stroke-width="1"/>
   
-    <rect x="28" y="24" width="10" height="10" rx="2.5" fill="#C3137A"/>
-<text x="46" y="33.5" font-size="13" font-weight="700" fill="#290F1E">about</text>
-<text x="97" y="33.5" font-size="12" font-weight="400" fill="#7C506A">git log --graph</text>
-    <line class="branch-line" style="--len:126" stroke-dasharray="126" x1="44" y1="78" x2="44" y2="204" stroke="#C3137A" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="28" y="24" width="10" height="10" rx="2.5" fill="#1F9D45"/>
+<text x="46" y="33.5" font-size="13" font-weight="700" fill="#0D2014">about</text>
+<text x="97" y="33.5" font-size="12" font-weight="400" fill="#4E6E58">git log --graph</text>
+    <line class="branch-line" style="--len:126" stroke-dasharray="126" x1="44" y1="78" x2="44" y2="204" stroke="#1F9D45" stroke-width="2.5" stroke-linecap="round"/>
     
-      <circle class="pop" style="--d:0.18s" cx="44" cy="78" r="5.5" fill="#C3137A" stroke="#FBF4F8" stroke-width="2"/>
-      <text class="fade" style="--d:0.18s" x="66" y="82" font-size="13" font-weight="400" fill="#7C506A">bda5565</text>
-      <text class="fade" style="--d:0.18s" x="138" y="82" font-size="13" font-weight="700" fill="#C3137A">(HEAD -&gt; main)</text>
-      <text class="fade" style="--d:0.18s" x="270" y="82" font-size="14" font-weight="700" fill="#290F1E">evolving monetis-backend (architecture lab) &amp; monetis-web</text>
-      <text class="fade" style="--d:0.18s" x="1248" y="82" text-anchor="end" font-size="13" font-weight="400" fill="#7C506A">today</text>
-    
-
-      <circle class="pop" style="--d:0.42s" cx="44" cy="120" r="5.5" fill="#CA127D" stroke="#FBF4F8" stroke-width="2"/>
-      <text class="fade" style="--d:0.42s" x="66" y="124" font-size="13" font-weight="400" fill="#7C506A">42ff869</text>
-      
-      <text class="fade" style="--d:0.42s" x="142" y="124" font-size="14" font-weight="400" fill="#290F1E">exploring Go systems &amp; Windows tooling in focus-guard</text>
-      <text class="fade" style="--d:0.42s" x="1248" y="124" text-anchor="end" font-size="13" font-weight="400" fill="#7C506A">this week</text>
+      <circle class="pop" style="--d:0.18s" cx="44" cy="78" r="5.5" fill="#1F9D45" stroke="#F3FAF5" stroke-width="2"/>
+      <text class="fade" style="--d:0.18s" x="66" y="82" font-size="13" font-weight="400" fill="#4E6E58">bda5565</text>
+      <text class="fade" style="--d:0.18s" x="138" y="82" font-size="13" font-weight="700" fill="#1F9D45">(HEAD -&gt; main)</text>
+      <text class="fade" style="--d:0.18s" x="270" y="82" font-size="14" font-weight="700" fill="#0D2014">evolving monetis-backend (architecture lab) &amp; monetis-web</text>
+      <text class="fade" style="--d:0.18s" x="1248" y="82" text-anchor="end" font-size="13" font-weight="400" fill="#4E6E58">today</text>
     
 
-      <circle class="pop" style="--d:0.66s" cx="44" cy="162" r="5.5" fill="#CA127D" stroke="#FBF4F8" stroke-width="2"/>
-      <text class="fade" style="--d:0.66s" x="66" y="166" font-size="13" font-weight="400" fill="#7C506A">efcd546</text>
+      <circle class="pop" style="--d:0.42s" cx="44" cy="120" r="5.5" fill="#239A44" stroke="#F3FAF5" stroke-width="2"/>
+      <text class="fade" style="--d:0.42s" x="66" y="124" font-size="13" font-weight="400" fill="#4E6E58">42ff869</text>
       
-      <text class="fade" style="--d:0.66s" x="142" y="166" font-size="14" font-weight="400" fill="#290F1E">shipped PromoBot (.NET 10 + MTProto) for real-time deal alerts</text>
-      <text class="fade" style="--d:0.66s" x="1248" y="166" text-anchor="end" font-size="13" font-weight="400" fill="#7C506A">last month</text>
+      <text class="fade" style="--d:0.42s" x="142" y="124" font-size="14" font-weight="400" fill="#0D2014">exploring Go systems &amp; Windows tooling in focus-guard</text>
+      <text class="fade" style="--d:0.42s" x="1248" y="124" text-anchor="end" font-size="13" font-weight="400" fill="#4E6E58">this week</text>
     
 
-      <circle class="pop" style="--d:0.90s" cx="44" cy="204" r="5.5" fill="#CA127D" stroke="#FBF4F8" stroke-width="2"/>
-      <text class="fade" style="--d:0.90s" x="66" y="208" font-size="13" font-weight="400" fill="#7C506A">216453c</text>
+      <circle class="pop" style="--d:0.66s" cx="44" cy="162" r="5.5" fill="#239A44" stroke="#F3FAF5" stroke-width="2"/>
+      <text class="fade" style="--d:0.66s" x="66" y="166" font-size="13" font-weight="400" fill="#4E6E58">efcd546</text>
       
-      <text class="fade" style="--d:0.90s" x="142" y="208" font-size="14" font-weight="400" fill="#290F1E">init: .NET, C# &amp; distributed systems journey</text>
-      <text class="fade" style="--d:0.90s" x="1248" y="208" text-anchor="end" font-size="13" font-weight="400" fill="#7C506A">2024</text>
+      <text class="fade" style="--d:0.66s" x="142" y="166" font-size="14" font-weight="400" fill="#0D2014">shipped PromoBot (.NET 10 + MTProto) for real-time deal alerts</text>
+      <text class="fade" style="--d:0.66s" x="1248" y="166" text-anchor="end" font-size="13" font-weight="400" fill="#4E6E58">last month</text>
+    
+
+      <circle class="pop" style="--d:0.90s" cx="44" cy="204" r="5.5" fill="#239A44" stroke="#F3FAF5" stroke-width="2"/>
+      <text class="fade" style="--d:0.90s" x="66" y="208" font-size="13" font-weight="400" fill="#4E6E58">216453c</text>
+      
+      <text class="fade" style="--d:0.90s" x="142" y="208" font-size="14" font-weight="400" fill="#0D2014">init: .NET, C# &amp; distributed systems journey</text>
+      <text class="fade" style="--d:0.90s" x="1248" y="208" text-anchor="end" font-size="13" font-weight="400" fill="#4E6E58">2024</text>
     
   
 </svg>

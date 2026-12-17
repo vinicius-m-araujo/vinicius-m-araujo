@@ -230,19 +230,22 @@ async function renderHeaderCard(mode, palette, avatarGrid) {
     }
   }
 
-  // Right: 5x7 Pixel Name on contribution grid
+  // Right: 5x7 Pixel Name on contribution grid (auto-scaled for up to ~8+ characters)
   const bitmap = textToPixelBitmap(config.headerName || "VINI");
   const totalCols = Math.max(bitmap.cols + 4, 29);
-  const totalRows = 11;
+  const totalRows = totalCols > 36 ? 13 : 11;
   const padLeft = Math.floor((totalCols - bitmap.cols) / 2);
-  const padTop = 2;
+  const padTop = Math.floor((totalRows - bitmap.rows) / 2);
 
   const gridStartX = 428;
-  const gridStartY = 34;
-  const cellW = 28.2;
-  const cellH = 24.4;
-  const sqW = 23.5;
-  const sqH = 20.5;
+  const availW = 820;
+  const availH = 268;
+  const cellW = availW / totalCols;
+  const cellH = Math.min(24.4, Math.max(cellW * 1.15, availH / totalRows));
+  const sqW = Number((cellW * 0.82).toFixed(1));
+  const sqH = Number((cellH * 0.84).toFixed(1));
+  const rx = Number(Math.max(2, Math.min(4, sqW * 0.17)).toFixed(1));
+  const gridStartY = 34 + Math.max(0, (availH - totalRows * cellH) / 2);
 
   const rand = seededRand(1337);
   const nameRects = [];
@@ -258,7 +261,7 @@ async function renderHeaderCard(mode, palette, avatarGrid) {
 
       // Base empty contribution square
       nameRects.push(
-        `<rect x="${x}" y="${y}" width="${sqW}" height="${sqH}" rx="4" fill="${palette.squares[0]}" fill-opacity="0.65"/>`
+        `<rect x="${x}" y="${y}" width="${sqW}" height="${sqH}" rx="${rx}" fill="${palette.squares[0]}" fill-opacity="0.65"/>`
       );
 
       // Random contribution graph flicker that fades out as the name reveals
@@ -266,18 +269,18 @@ async function renderHeaderCard(mode, palette, avatarGrid) {
         const noiseShade = palette.squares[1 + Math.floor(rand() * 3)];
         const nd = (rand() * 0.35).toFixed(3);
         nameRects.push(
-          `<rect class="noise-sq" style="--d:${nd}s" opacity="0" x="${x}" y="${y}" width="${sqW}" height="${sqH}" rx="4" fill="${noiseShade}"/>`
+          `<rect class="noise-sq" style="--d:${nd}s" opacity="0" x="${x}" y="${y}" width="${sqW}" height="${sqH}" rx="${rx}" fill="${noiseShade}"/>`
         );
       }
 
       if (isLetter) {
-        const delay = (0.35 + c * 0.045 + r * 0.015).toFixed(3);
-        const sweepDelay = (1.35 + c * 0.035).toFixed(3);
+        const delay = (0.35 + c * 0.025 + r * 0.012).toFixed(3);
+        const sweepDelay = (1.35 + c * 0.022).toFixed(3);
         const letterFill = palette.squares[4];
-        const sweepFill = palette.sweep || (mode === "dark" ? "#E9D5FF" : "#A78BFA");
+        const sweepFill = palette.sweep || (mode === "dark" ? "#B8FFD0" : "#58C87B");
         nameRects.push(
-          `<rect class="pop" style="--d:${delay}s" x="${x}" y="${y}" width="${sqW}" height="${sqH}" rx="4" fill="${letterFill}"/>`,
-          `<rect class="sweep" style="--d:${sweepDelay}s" opacity="0" x="${x}" y="${y}" width="${sqW}" height="${sqH}" rx="4" fill="${sweepFill}"/>`
+          `<rect class="pop" style="--d:${delay}s" x="${x}" y="${y}" width="${sqW}" height="${sqH}" rx="${rx}" fill="${letterFill}"/>`,
+          `<rect class="sweep" style="--d:${sweepDelay}s" opacity="0" x="${x}" y="${y}" width="${sqW}" height="${sqH}" rx="${rx}" fill="${sweepFill}"/>`
         );
       }
     }

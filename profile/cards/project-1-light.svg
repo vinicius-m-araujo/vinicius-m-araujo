@@ -129,31 +129,31 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="629" height="194" rx="12" fill="#FBF4F8" stroke="#E9C9DB" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="629" height="194" rx="12" fill="#F3FAF5" stroke="#CBE5D3" stroke-width="1"/>
   
-    <rect class="pop" style="--d:0.12s" x="28" y="26" width="9" height="9" rx="2" fill="#EE96C9"/><rect class="pop" style="--d:0.18s" x="42" y="26" width="9" height="9" rx="2" fill="#EA3EA2"/><rect class="pop" style="--d:0.24s" x="56" y="26" width="9" height="9" rx="2" fill="#CA127D"/><rect class="pop" style="--d:0.30s" x="70" y="26" width="9" height="9" rx="2" fill="#860952"/>
-    <text x="28" y="64" font-size="20" font-weight="700" fill="#290F1E">monetis-backend</text>
-    <text class="pop" style="--d:0.10s" x="602" y="58" text-anchor="end" font-size="16" font-weight="700" fill="#C3137A">↗</text>
-    <text class="fade" style="--d:0.22s" x="28" y="96" font-size="13.5" font-weight="400" fill="#7C506A">Personal finance REST API &amp; architecture lab built with</text>
-<text class="fade" style="--d:0.30s" x="28" y="118" font-size="13.5" font-weight="400" fill="#7C506A">ASP.NET Core &amp; SQL Server.</text>
+    <rect class="pop" style="--d:0.12s" x="28" y="26" width="9" height="9" rx="2" fill="#A7E3B8"/><rect class="pop" style="--d:0.18s" x="42" y="26" width="9" height="9" rx="2" fill="#58C87B"/><rect class="pop" style="--d:0.24s" x="56" y="26" width="9" height="9" rx="2" fill="#239A44"/><rect class="pop" style="--d:0.30s" x="70" y="26" width="9" height="9" rx="2" fill="#116329"/>
+    <text x="28" y="64" font-size="20" font-weight="700" fill="#0D2014">monetis-backend</text>
+    <text class="pop" style="--d:0.10s" x="602" y="58" text-anchor="end" font-size="16" font-weight="700" fill="#1F9D45">↗</text>
+    <text class="fade" style="--d:0.22s" x="28" y="96" font-size="13.5" font-weight="400" fill="#4E6E58">Personal finance REST API &amp; architecture lab built with</text>
+<text class="fade" style="--d:0.30s" x="28" y="118" font-size="13.5" font-weight="400" fill="#4E6E58">ASP.NET Core &amp; SQL Server.</text>
     <g>
-      <rect class="pop" style="--d:0.25s" x="28" y="152" width="11" height="11" rx="3" fill="#C3137A"/>
-      <text x="46" y="162" font-size="12.5" font-weight="700" fill="#290F1E">C#</text>
+      <rect class="pop" style="--d:0.25s" x="28" y="152" width="11" height="11" rx="3" fill="#1F9D45"/>
+      <text x="46" y="162" font-size="12.5" font-weight="700" fill="#0D2014">C#</text>
     </g>
     
       <g class="pop" style="--d:0.44s">
-        <rect x="508" y="146" width="94" height="24" rx="5" fill="#F1DFEA" stroke="#E9C9DB" stroke-width="1"/>
-        <text x="555" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#290F1E">SQL Server</text>
+        <rect x="508" y="146" width="94" height="24" rx="5" fill="#E1EFE5" stroke="#CBE5D3" stroke-width="1"/>
+        <text x="555" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#0D2014">SQL Server</text>
       </g>
     
       <g class="pop" style="--d:0.38s">
-        <rect x="390.8" y="146" width="109.19999999999999" height="24" rx="5" fill="#F1DFEA" stroke="#E9C9DB" stroke-width="1"/>
-        <text x="445.4" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#290F1E">ASP.NET Core</text>
+        <rect x="390.8" y="146" width="109.19999999999999" height="24" rx="5" fill="#E1EFE5" stroke="#CBE5D3" stroke-width="1"/>
+        <text x="445.4" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#0D2014">ASP.NET Core</text>
       </g>
     
       <g class="pop" style="--d:0.32s">
-        <rect x="243.20000000000002" y="146" width="139.6" height="24" rx="5" fill="#F1DFEA" stroke="#E9C9DB" stroke-width="1"/>
-        <text x="313" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#290F1E">Architecture Lab</text>
+        <rect x="243.20000000000002" y="146" width="139.6" height="24" rx="5" fill="#E1EFE5" stroke="#CBE5D3" stroke-width="1"/>
+        <text x="313" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#0D2014">Architecture Lab</text>
       </g>
     
   

@@ -129,13 +129,13 @@
 
     
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="63" rx="12" fill="#150A10" stroke="#3C1B2E" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="63" rx="12" fill="#09130D" stroke="#1B3524" stroke-width="1"/>
   
-    <rect x="28" y="26" width="10" height="10" rx="2.5" fill="#F434A4"/>
-<text x="46" y="35.5" font-size="13" font-weight="700" fill="#F8EDF3">projects</text>
-<text x="121.6" y="35.5" font-size="12" font-weight="400" fill="#B992A9">featured repositories (4)</text>
+    <rect x="28" y="26" width="10" height="10" rx="2.5" fill="#39D353"/>
+<text x="46" y="35.5" font-size="13" font-weight="700" fill="#EDF9F0">projects</text>
+<text x="121.6" y="35.5" font-size="12" font-weight="400" fill="#85A78F">featured repositories (4)</text>
     <g class="fade" style="--d:0.2s">
-      <rect x="1196" y="27" width="10" height="10" rx="2.5" fill="#5A163E"/><rect x="1211" y="27" width="10" height="10" rx="2.5" fill="#981662"/><rect x="1226" y="27" width="10" height="10" rx="2.5" fill="#E4118C"/><rect x="1241" y="27" width="10" height="10" rx="2.5" fill="#F745AD"/>
+      <rect x="1196" y="27" width="10" height="10" rx="2.5" fill="#0E4429"/><rect x="1211" y="27" width="10" height="10" rx="2.5" fill="#006D32"/><rect x="1226" y="27" width="10" height="10" rx="2.5" fill="#26A641"/><rect x="1241" y="27" width="10" height="10" rx="2.5" fill="#39D353"/>
     </g>
   
 </svg>

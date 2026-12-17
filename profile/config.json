@@ -1,6 +1,6 @@
 {
   "username": "vinicius-m-araujo",
-  "headerName": "VINI",
+  "headerName": "VINICIUS",
   "role": "Software Engineer @ Stone Co.",
   "location": "Goiânia, Brazil",
   "avatar": {
@@ -159,71 +159,71 @@
     }
   ],
   "theme": {
-    "name": "random-hsl-325",
+    "name": "green",
     "light": {
-      "card": "#FBF4F8",
-      "border": "#E9C9DB",
-      "text": "#290F1E",
-      "secondary": "#7C506A",
-      "accent": "#C3137A",
-      "sweep": "#F457B3",
-      "streakHi": "#710946",
+      "card": "#F3FAF5",
+      "border": "#CBE5D3",
+      "text": "#0D2014",
+      "secondary": "#4E6E58",
+      "accent": "#1F9D45",
+      "sweep": "#58C87B",
+      "streakHi": "#0A4A1D",
       "squares": [
-        "#F1DFEA",
-        "#EE96C9",
-        "#EA3EA2",
-        "#CA127D",
-        "#860952"
+        "#E1EFE5",
+        "#A7E3B8",
+        "#58C87B",
+        "#239A44",
+        "#116329"
       ],
       "avatarShades": [
-        "#F1DFEA",
-        "#EEAFD4",
-        "#EB70B8",
-        "#E8309C",
-        "#CA127D",
-        "#980B5D",
-        "#65063D"
+        "#E1EFE5",
+        "#BFECC9",
+        "#8ADAA1",
+        "#52C374",
+        "#279B48",
+        "#177232",
+        "#0C421C"
       ],
       "langShades": [
-        "#860952",
-        "#CA127D",
-        "#E949A6",
-        "#9E102E",
-        "#EB8EC4",
-        "#A06A89"
+        "#116329",
+        "#239A44",
+        "#58C87B",
+        "#0D3B1D",
+        "#8ADAA1",
+        "#71947C"
       ]
     },
     "dark": {
-      "card": "#150A10",
-      "border": "#3C1B2E",
-      "text": "#F8EDF3",
-      "secondary": "#B992A9",
-      "accent": "#F434A4",
-      "sweep": "#FDB4DF",
-      "streakHi": "#FC9CD4",
+      "card": "#09130D",
+      "border": "#1B3524",
+      "text": "#EDF9F0",
+      "secondary": "#85A78F",
+      "accent": "#39D353",
+      "sweep": "#B8FFD0",
+      "streakHi": "#88F5A0",
       "squares": [
-        "#291420",
-        "#5A163E",
-        "#981662",
-        "#E4118C",
-        "#F745AD"
+        "#14241A",
+        "#0E4429",
+        "#006D32",
+        "#26A641",
+        "#39D353"
       ],
       "avatarShades": [
-        "#26121E",
-        "#4B1635",
-        "#78174F",
-        "#B11670",
-        "#EE1794",
-        "#F84FB1",
-        "#FD9BD4"
+        "#122319",
+        "#143D24",
+        "#176335",
+        "#1F8C46",
+        "#2FB85B",
+        "#4FE073",
+        "#88F5A0"
       ],
       "langShades": [
-        "#F745AD",
-        "#E2128C",
-        "#971761",
-        "#FC9CD4",
-        "#711428",
-        "#93627E"
+        "#39D353",
+        "#26A641",
+        "#006D32",
+        "#7CE38B",
+        "#184D2C",
+        "#4A6E57"
       ]
     }
   }
